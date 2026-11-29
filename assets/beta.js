@@ -1,7 +1,7 @@
 // Send phones straight to their beta; computers keep both buttons.
 (function () {
   var TF = 'https://testflight.apple.com/join/VZxPs2MQ';
-  var GP = 'https://play.google.com/apps/testing/app.jitz';
+  var GP = 'https://play.google.com/store/apps/details?id=app.jitz';
   var ua = navigator.userAgent || '';
   var p = /iPhone|iPod/.test(ua) ? 'iPhone' : /Android/.test(ua) ? 'Android' : null;
   if (!p) return;
