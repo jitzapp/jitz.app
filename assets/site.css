@@ -19,3 +19,6 @@ img{max-width:none}
 .beta-alt a{color:var(--acc-text);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;margin:0 -8px}
 @media (prefers-color-scheme: light){.gb{--gb:linear-gradient(to bottom right,#3f3f46 0%,var(--lo) 24%,var(--lo) 76%,#3f3f46 100%)}}
 .beta.is-one{display:block !important;width:100%;align-self:stretch}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+@media (max-width: 760px){.mfirst{order:-1}}
